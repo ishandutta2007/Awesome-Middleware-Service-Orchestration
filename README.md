@@ -6,7 +6,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Middleware-Service-Orchestration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Middleware-Service-Orchestration?style=flat-square&color=yellow" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Middleware-Service-Orchestration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Middleware-Service-Orchestration?style=flat-square&color=yellow" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Middleware-Service-Orchestration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Middleware-Service-Orchestration?style=flat-square&color=blue" alt="GitHub Forks"/></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
@@ -66,87 +66,87 @@ The global enterprise middleware, iPaaS, and service orchestration market is est
 
 ## 💻 Open-Source GitHub Projects
 
-*(Sorted by GitHub Stars — Descending)*
+*(Sorted by GitHub_Stars — Descending)*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable visual workflow and integration automation tool with 400+ service connectors, webhook triggers, custom JavaScript/Python nodes, and AI agent flows.
 
-- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
+- **[Kong Gateway (`Kong/kong`)](https://github.com/Kong/kong)** [![GitHub_Stars](https://img.shields.io/github/stars/Kong/kong?style=social&color=white)](https://github.com/Kong/kong/stargazers)  
   Cloud-native open-source API gateway and service connectivity layer handling traffic routing, rate limiting, authentication, and plugin-based mediation.
 
-- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Distributed event streaming platform serving as the high-throughput event backbone for asynchronous microservice choreography and CDC pipelines.
 
-- **[Conductor (`conductor-oss/conductor`)](https://github.com/conductor-oss/conductor)** [![GitHub stars](https://img.shields.io/github/stars/conductor-oss/conductor?style=social&color=white)](https://github.com/conductor-oss/conductor/stargazers)  
+- **[Conductor (`conductor-oss/conductor`)](https://github.com/conductor-oss/conductor)** [![GitHub_Stars](https://img.shields.io/github/stars/conductor-oss/conductor?style=social&color=white)](https://github.com/conductor-oss/conductor/stargazers)  
   Apache-2.0 distributed microservice and AI agent orchestration engine created at Netflix supporting JSON DSL workflows, polyglot workers, and visual execution graphs.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Apache-2.0 declarative YAML workflow and event-driven data/service orchestrator with hundreds of plugins.
 
-- **[Dapr (`dapr/dapr`)](https://github.com/dapr/dapr)** [![GitHub stars](https://img.shields.io/github/stars/dapr/dapr?style=social&color=white)](https://github.com/dapr/dapr/stargazers)  
+- **[Dapr (`dapr/dapr`)](https://github.com/dapr/dapr)** [![GitHub_Stars](https://img.shields.io/github/stars/dapr/dapr?style=social&color=white)](https://github.com/dapr/dapr/stargazers)  
   CNCF graduated distributed application runtime providing portable building blocks for service-to-service invocation, durable workflows, pub/sub messaging, and state management.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   MIT-licensed durable execution platform enabling developers to write fault-tolerant microservice orchestrations and Sagas as native code in Go, Java, TypeScript, Python, .NET, and PHP.
 
-- **[NATS (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+- **[NATS (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub_Stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
   CNCF lightweight, high-performance connective tissue for distributed microservices supporting request-reply, pub/sub, JetStream persistence, and key-value stores.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform and workflow engine to turn scripts into workflows and UIs in Python, TypeScript, Go, Bash, and SQL.
 
-- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
+- **[Apache APISIX (`apache/apisix`)](https://github.com/apache/apisix)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/apisix?style=social&color=white)](https://github.com/apache/apisix/stargazers)  
   Dynamic, real-time, high-performance Apache open-source API gateway featuring hot-reloading routes, gRPC transcoding, and multi-protocol orchestration.
 
-- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
   Open-source background jobs and durable workflow orchestration platform for TypeScript/JavaScript with zero-timeout execution and automatic retries.
 
-- **[Apache DolphinScheduler (`apache/dolphinscheduler`)](https://github.com/apache/dolphinscheduler)** [![GitHub stars](https://img.shields.io/github/stars/apache/dolphinscheduler?style=social&color=white)](https://github.com/apache/dolphinscheduler/stargazers)  
+- **[Apache DolphinScheduler (`apache/dolphinscheduler`)](https://github.com/apache/dolphinscheduler)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/dolphinscheduler?style=social&color=white)](https://github.com/apache/dolphinscheduler/stargazers)  
   Distributed, extensible visual DAG workflow orchestration platform designed for high-reliability enterprise data and service pipelines.
 
-- **[Activiti (`Activiti/Activiti`)](https://github.com/Activiti/Activiti)** [![GitHub stars](https://img.shields.io/github/stars/Activiti/Activiti?style=social&color=white)](https://github.com/Activiti/Activiti/stargazers)  
+- **[Activiti (`Activiti/Activiti`)](https://github.com/Activiti/Activiti)** [![GitHub_Stars](https://img.shields.io/github/stars/Activiti/Activiti?style=social&color=white)](https://github.com/Activiti/Activiti/stargazers)  
   Open-source lightweight workflow and Business Process Management (BPM) platform designed for cloud-native Spring Boot and Kubernetes deployments.
 
-- **[Flowable (`flowable/flowable-engine`)](https://github.com/flowable/flowable-engine)** [![GitHub stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
+- **[Flowable (`flowable/flowable-engine`)](https://github.com/flowable/flowable-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
   Apache-2.0 compact and high-performance Java business process engine supporting BPMN 2.0, CMMN case management, and DMN decision tables.
 
-- **[Uber Cadence (`cadence-workflow/cadence`)](https://github.com/cadence-workflow/cadence)** [![GitHub stars](https://img.shields.io/github/stars/cadence-workflow/cadence?style=social&color=white)](https://github.com/cadence-workflow/cadence/stargazers)  
+- **[Uber Cadence (`cadence-workflow/cadence`)](https://github.com/cadence-workflow/cadence)** [![GitHub_Stars](https://img.shields.io/github/stars/cadence-workflow/cadence?style=social&color=white)](https://github.com/cadence-workflow/cadence/stargazers)  
   MIT-licensed distributed, scalable, durable workflow orchestration engine created at Uber for fault-tolerant asynchronous business logic.
 
-- **[Benthos / Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Benthos / Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   Declarative, stateless stream processor and connector bridge mediating between 200+ protocols.
 
-- **[Hatchet (`hatchet-dev/hatchet`)](https://github.com/hatchet-dev/hatchet)** [![GitHub stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
+- **[Hatchet (`hatchet-dev/hatchet`)](https://github.com/hatchet-dev/hatchet)** [![GitHub_Stars](https://img.shields.io/github/stars/hatchet-dev/hatchet?style=social&color=white)](https://github.com/hatchet-dev/hatchet/stargazers)  
   MIT-licensed distributed, fault-tolerant task queue and DAG workflow orchestrator backed by PostgreSQL with built-in concurrency, rate limiting, and retries.
 
-- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
+- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel?style=social&color=white)](https://github.com/apache/camel/stargazers)  
   Industry-standard open-source integration framework implementing all Enterprise Integration Patterns (EIP) with 300+ components and connectors for Spring Boot, Quarkus, and Kafka.
 
-- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub_Stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
   Event-driven durable execution engine and queue enabling developers to build reliable multi-step workflows and AI agents without managing infrastructure.
 
-- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
+- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub_Stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
   Open-source Rust distributed durable execution runtime turning standard HTTP/gRPC handlers into resilient, exactly-once stateful workflows and virtual objects.
 
-- **[Zeebe / Camunda (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Zeebe / Camunda (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   Source-available/open-source horizontally scalable BPMN 2.0 workflow and DMN decision engine engineered for cloud-native microservice orchestration.
 
-- **[KrakenD (`krakend/krakend-ce`)](https://github.com/krakend/krakend-ce)** [![GitHub stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
+- **[KrakenD (`krakend/krakend-ce`)](https://github.com/krakend/krakend-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/krakend/krakend-ce?style=social&color=white)](https://github.com/krakend/krakend-ce/stargazers)  
   Ultra-fast stateless Go API Gateway specializing in Backend-for-Frontend (BFF) response aggregation.
 
-- **[Spring Integration (`spring-projects/spring-integration`)](https://github.com/spring-projects/spring-integration)** [![GitHub stars](https://img.shields.io/github/stars/spring-projects/spring-integration?style=social&color=white)](https://github.com/spring-projects/spring-integration/stargazers)  
+- **[Spring Integration (`spring-projects/spring-integration`)](https://github.com/spring-projects/spring-integration)** [![GitHub_Stars](https://img.shields.io/github/stars/spring-projects/spring-integration?style=social&color=white)](https://github.com/spring-projects/spring-integration/stargazers)  
   Open-source extension of the Spring programming model providing lightweight messaging, channels, routers, transformers, and adapters inside Java applications.
 
-- **[Apache ServiceMix & Karaf (`apache/karaf`)](https://github.com/apache/karaf)** [![GitHub stars](https://img.shields.io/github/stars/apache/karaf?style=social&color=white)](https://github.com/apache/karaf/stargazers)  
+- **[Apache ServiceMix & Karaf (`apache/karaf`)](https://github.com/apache/karaf)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/karaf?style=social&color=white)](https://github.com/apache/karaf/stargazers)  
   Modular OSGi runtime containers powering classic enterprise ESB deployments.
 
-- **[Apache Camel Karavan (`apache/camel-karavan`)](https://github.com/apache/camel-karavan)** [![GitHub stars](https://img.shields.io/github/stars/apache/camel-karavan?style=social&color=white)](https://github.com/apache/camel-karavan/stargazers)  
+- **[Apache Camel Karavan (`apache/camel-karavan`)](https://github.com/apache/camel-karavan)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/camel-karavan?style=social&color=white)](https://github.com/apache/camel-karavan/stargazers)  
   Visual low-code integration designer and runtime built on Apache Camel enabling drag-and-drop EIP service orchestration directly on Kubernetes and Docker.
 
-- **[LittleHorse (`littlehorse-enterprises/littlehorse`)](https://github.com/littlehorse-enterprises/littlehorse)** [![GitHub stars](https://img.shields.io/github/stars/littlehorse-enterprises/littlehorse?style=social&color=white)](https://github.com/littlehorse-enterprises/littlehorse/stargazers)  
+- **[LittleHorse (`littlehorse-enterprises/littlehorse`)](https://github.com/littlehorse-enterprises/littlehorse)** [![GitHub_Stars](https://img.shields.io/github/stars/littlehorse-enterprises/littlehorse?style=social&color=white)](https://github.com/littlehorse-enterprises/littlehorse/stargazers)  
   Kafka-backed microservice orchestration engine with native Java, Go, Python, and C# SDKs.
 
-- **[WSO2 Micro Integrator (`wso2/micro-integrator`)](https://github.com/wso2/micro-integrator)** [![GitHub stars](https://img.shields.io/github/stars/wso2/micro-integrator?style=social&color=white)](https://github.com/wso2/micro-integrator/stargazers)  
+- **[WSO2 Micro Integrator (`wso2/micro-integrator`)](https://github.com/wso2/micro-integrator)** [![GitHub_Stars](https://img.shields.io/github/stars/wso2/micro-integrator?style=social&color=white)](https://github.com/wso2/micro-integrator/stargazers)  
   Apache-2.0 cloud-native ESB and integration runtime featuring a VS Code visual flow designer, protocol mediation, and prebuilt enterprise connectors.
 
 **Frameworks for building custom systems**: Combine **Apache Camel + Karavan** (for EIP protocol mediation) with **Temporal / Conductor / Flowable** (for stateful Sagas & BPMN), **Dapr + NATS / Kafka** (for event-driven messaging), and **Kong / Apache APISIX** for a complete, vendor-independent middleware and service orchestration stack.
