@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.25">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="150" y1="0" x2="150" y2="300" />
+    <line x1="300" y1="0" x2="300" y2="300" />
+    <line x1="450" y1="0" x2="450" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="750" y1="0" x2="750" y2="300" />
+    <line x1="900" y1="0" x2="900" y2="300" />
+    <line x1="1050" y1="0" x2="1050" y2="300" />
+  </g>
+
+  <!-- Dynamic Background Orchestration Flows (kept behind foreground text) -->
+  <g opacity="0.35" fill="none" stroke-width="2">
+    <path id="flow1" d="M 40,250 C 250,250 300,50 600,50 C 900,50 950,250 1160,250" stroke="#38bdf8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="160" to="0" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path id="flow2" d="M 40,50 C 280,50 320,250 600,250 C 880,250 920,50 1160,50" stroke="#a855f7" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="160" dur="7s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Data Packets -->
+  <g filter="url(#glow)" opacity="0.7">
+    <circle r="4" fill="#38bdf8">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M 40,250 C 250,250 300,50 600,50 C 900,50 950,250 1160,250" />
+    </circle>
+    <circle r="4" fill="#c084fc">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M 40,50 C 280,50 320,250 600,250 C 880,250 920,50 1160,50" />
+    </circle>
+  </g>
+
+  <!-- Decorative Side Nodes -->
+  <g opacity="0.5">
+    <circle cx="90" cy="150" r="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="90" cy="150" r="5" fill="#38bdf8">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1110" cy="150" r="14" fill="#1e293b" stroke="#c084fc" stroke-width="2" />
+    <circle cx="1110" cy="150" r="5" fill="#c084fc">
+      <animate attributeName="r" values="4;7;4" dur="2.5s" begin="1.2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle Container -->
+  <rect x="140" y="72" width="920" height="156" rx="14" fill="#0f172a" fill-opacity="0.82" stroke="url(#accentGrad)" stroke-width="1.5" />
+
+  <!-- Foreground Title -->
+  <text x="600" y="135" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#f8fafc" letter-spacing="0.5">
+    Awesome Middleware &amp; Service Orchestration
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="420" y="152" width="360" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+  <!-- Foreground Subtitle -->
+  <text x="600" y="188" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1" letter-spacing="0.4">
+    Enterprise Integration Patterns • Durable Workflows • BPMN 2.0 • Event-Driven Brokers
+  </text>
+</svg>
